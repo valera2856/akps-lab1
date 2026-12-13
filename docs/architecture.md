@@ -20,6 +20,10 @@
 ## Commands для користувача
 `/git-init`, `/create-project`, `/create-build`, `/create-actions`, `/check`, `/init`.
 
+
+> Примітка: у VS Code є вбудована команда `/init` (генерує `copilot-instructions.md`), тому оркестратор
+> з файлу `init.prompt.md` має ім'я **`/lab-init`**, щоб не було конфлікту імен.
+
 ## Потік даних між етапами
 ```
 /init

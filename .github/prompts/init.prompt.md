@@ -1,4 +1,5 @@
 ---
+name: lab-init
 agent: build-engineer
 description: Оркестратор — послідовно запускає git-init, create-project, create-build, create-actions і check.
 ---
