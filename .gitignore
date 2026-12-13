@@ -1,0 +1,10 @@
+build/
+out/
+cmake-build-*/
+*.o
+*.obj
+*.exe
+.vs/
+.vscode/
+.idea/
+.DS_Store
