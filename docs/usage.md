@@ -17,7 +17,7 @@ git push -u origin master develop feature/hello-agent
 ## 3. Запуск агента
 У Copilot Chat → режим **Agent** → агент **build-engineer** → команда:
 ```
-/init
+/lab-init
 ```
 Окремі кроки: `/git-init`, `/create-project`, `/create-build`, `/create-actions`, `/check`.
 
